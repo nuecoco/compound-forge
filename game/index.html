@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compound Forge — a word game</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>COMPOUND FORGE</h1>
+    <p class="tagline">Forge two word-parts into one real compound word. Order matters.</p>
+  </header>
+  <section id="status" aria-label="Game status">
+    <div class="stat"><span class="label">SCORE</span><span class="value" id="score">0</span></div>
+    <div class="stat"><span class="label">LEVEL</span><span class="value" id="level">1</span></div>
+    <div class="stat"><span class="label">FORGES LEFT</span><span class="value" id="forges">10</span></div>
+    <div class="stat"><span class="label">STRIKES</span><span class="value" id="strikes"></span></div>
+    <div class="stat"><span class="label">CHAIN</span><span class="value" id="chain">—</span></div>
+    <div class="stat"><span class="label">BEST</span><span class="value" id="best">0</span></div>
+  </section>
+  <p id="message" class="message info" role="status">Pick two parts, first then second. Order matters.</p>
+  <section id="howto" class="panel"></section>
+  <section id="forge">
+    <div id="anvil" aria-label="The anvil"></div>
+    <div class="forge-buttons">
+      <button id="forgeBtn" class="big-btn" type="button">FORGE — Enter</button>
+      <button id="clearBtn" class="small-btn" type="button">CLEAR — Backspace</button>
+      <button id="newBtn" class="small-btn" type="button">NEW GAME — R</button>
+    </div>
+    <div id="rack" aria-label="The part rack"></div>
+    <p class="hint">Click two tiles, or press keys 1–8, then FORGE.</p>
+  </section>
+  <section id="end" class="panel hidden"></section>
+  <footer>Compound Forge — a word game about forging compound words. No network, no sound, just words.</footer>
+</div>
+<p id="sr-status" class="sr-only" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
